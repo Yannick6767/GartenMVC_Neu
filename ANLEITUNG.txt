@@ -1,0 +1,14 @@
+VERDANT – Garten MVC (Redesign)
+
+1. ZIP entpacken.
+2. Den Ordner GartenMVC in Visual Studio Code öffnen.
+3. index.html mit Live Server öffnen.
+
+Die fertigen JavaScript-Dateien liegen bereits in dist/.
+Wenn du TypeScript veränderst, führe im Terminal aus:
+  npm install --save-dev typescript
+  npx tsc
+
+Unveränderte Funktionen: Pflanzen hinzufügen/löschen, Bewässerung starten/stoppen.
+Hinweis: Daten werden wie zuvor nicht dauerhaft gespeichert.
+Das Designbild wurde mit Microsoft Copilot generiert.
